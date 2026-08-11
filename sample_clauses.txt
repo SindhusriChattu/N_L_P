@@ -1,0 +1,22 @@
+SAMPLE 1 - HIGH RISK
+
+The Company may terminate this agreement at any time without notice. The Contractor
+shall indemnify and hold harmless the Company from any and all claims, losses,
+damages and expenses. The Contractor shall assign all intellectual property created
+during the engagement to the Company.
+
+SAMPLE 2 - MEDIUM RISK
+
+The Customer shall pay the invoice within 30 days. Late payment may result in
+interest. The parties agree to arbitration under the governing law of the applicable
+jurisdiction.
+
+SAMPLE 3 - DATA PRIVACY
+
+The Company may collect personal data and share personal information with third
+parties for business purposes. Such data processing may continue after termination.
+
+SAMPLE 4 - LOWER RISK
+
+Either party may terminate this agreement by providing 30 days prior written notice,
+subject to mutual written consent and except as required by law.
